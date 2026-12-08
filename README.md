@@ -1,9 +1,9 @@
-# Kinlock-Org.github.io
+# kinlock-stellar.github.io
 
-[![Docs](https://img.shields.io/badge/docs-live-brightgreen)](https://kinlock-org.github.io)
+[![Docs](https://img.shields.io/badge/docs-live-brightgreen)](https://kinlock-stellar.github.io)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
-The Kinlock documentation hub: the hosted site at [kinlock-org.github.io](https://kinlock-org.github.io), and where documentation issues for the whole org get filed and picked up.
+The Kinlock documentation hub: the hosted site at [kinlock-stellar.github.io](https://kinlock-stellar.github.io), and where documentation issues for the whole org get filed and picked up.
 
 ## See it in action
 
@@ -15,7 +15,7 @@ A 25-second overview of the hub — the site itself, the four repos it explains,
 
 ## The site
 
-Plain static HTML and CSS — no framework, no build step, no dependencies. It explains what Kinlock is and summarizes each of the four code repos, then links out to the canonical docs in [`Kinlock-Org/.github`](https://github.com/Kinlock-Org/.github) for depth, so there is one source of truth rather than two copies that can drift apart.
+Plain static HTML and CSS — no framework, no build step, no dependencies. It explains what Kinlock is and summarizes each of the four code repos, then links out to the canonical docs in [`kinlock-stellar/.github`](https://github.com/kinlock-stellar/.github) for depth, so there is one source of truth rather than two copies that can drift apart.
 
 | File | What it covers |
 |---|---|
@@ -42,21 +42,20 @@ Blank issues are disabled: a **security** report goes through the org `SECURITY.
 
 | Name | Role | GitHub | Contact |
 |---|---|---|---|
-| Adenike Ajala | Core Maintainer (Smart Contracts & Protocol) | [@abrcrmb](https://github.com/abrcrmb) | [Email](mailto:adenikeajala2018@gmail.com) |
-| Ayobami Yazar | Core Maintainer (Full-Stack & Integrations) | [@YazarAyobami](https://github.com/YazarAyobami) | [Email](mailto:Yazarayobami76@gmail.com) |
+| king-daveed | Core Maintainer | [@king-daveed](https://github.com/king-daveed) | [Email](mailto:davidayobami123@gmail.com) |
 
 ## Community & Discussions
 
-- **Discussions:** [GitHub Discussions](https://github.com/Kinlock-Org/Kinlock-Org.github.io/discussions)
-- **Documentation Portal:** [kinlock-org.github.io](https://kinlock-org.github.io)
-- **Report Security Vulnerabilities:** Follow [`SECURITY.md`](https://github.com/Kinlock-Org/.github/blob/main/SECURITY.md)
+- **Discussions:** [GitHub Discussions](https://github.com/kinlock-stellar/kinlock-stellar.github.io/discussions)
+- **Documentation Portal:** [kinlock-stellar.github.io](https://kinlock-stellar.github.io)
+- **Report Security Vulnerabilities:** Follow [`SECURITY.md`](https://github.com/kinlock-stellar/.github/blob/main/SECURITY.md)
 
 ## Contributors
 
 Thanks to everyone who has contributed to Kinlock!
 
-[![Contributors](https://contrib.rocks/image?repo=Kinlock-Org/Kinlock-Org.github.io)](https://github.com/Kinlock-Org/Kinlock-Org.github.io/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=kinlock-stellar/kinlock-stellar.github.io)](https://github.com/kinlock-stellar/kinlock-stellar.github.io/graphs/contributors)
 
 ## Roadmap
 
-This repo keeps no `ROADMAP.md` of its own. It is tracked as row `W-10` in [`Kinlock-Org/.github` → `docs/ROADMAP.md`](https://github.com/Kinlock-Org/.github/blob/main/docs/ROADMAP.md).
+This repo keeps no `ROADMAP.md` of its own. It is tracked as row `W-10` in [`kinlock-stellar/.github` → `docs/ROADMAP.md`](https://github.com/kinlock-stellar/.github/blob/main/docs/ROADMAP.md).

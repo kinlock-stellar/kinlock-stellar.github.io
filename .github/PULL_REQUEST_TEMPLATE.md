@@ -9,6 +9,6 @@
 
 ## Org roadmap
 <!-- this repo doesn't keep its own ROADMAP.md (see README); note whether this touches row W-10
-     in Kinlock-Org/.github's docs/ROADMAP.md, and update it there if so -->
+     in kinlock-stellar/.github's docs/ROADMAP.md, and update it there if so -->
 
 ## Assumptions and open questions
